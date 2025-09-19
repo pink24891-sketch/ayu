@@ -1,23 +1,41 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
   <meta charset="UTF-8">
-  <title>Congrats</title>
+  <title>Congrats Page</title>
   <style>
     body {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      height: 100vh;
-      margin: 0;
-      font-size: 3rem;
-      font-family: sans-serif;
-      background: #fff;
-      color: #2b8a3e;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 20%;
+    }
+    h1 {
+      font-size: 2.5em;
+      color: green;
+    }
+    button {
+      margin-top: 20px;
+      padding: 12px 20px;
+      font-size: 1.2em;
+      border: none;
+      border-radius: 8px;
+      background-color: #ff5252;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #e04848;
     }
   </style>
 </head>
 <body>
-  Congrats, you are healthy!
+  <h1>🎉 Congrats! You are healthy 🎉</h1>
+  <button onclick="goToYelp()">🍔 Buy Food Near Me</button>
+
+  <script>
+    function goToYelp() {
+      window.open("https://www.yelp.com/search?find_desc=food&find_loc=near_me", "_blank");
+    }
+  </script>
 </body>
 </html>
